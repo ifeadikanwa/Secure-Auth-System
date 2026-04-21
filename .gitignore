@@ -1,0 +1,8 @@
+# compiled binaries
+*.out
+user_app
+server_app
+totpa_app
+
+# mac
+.DS_Store
